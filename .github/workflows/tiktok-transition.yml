@@ -1,0 +1,34 @@
+name: PSFR approved TikTok transition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tiktok-transition.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '10 7,19 8-15 12 *'
+permissions:
+  contents: write
+concurrency:
+  group: psfr-graphics
+  cancel-in-progress: false
+jobs:
+  campaign:
+    if: github.event_name != 'push' || github.event.head_commit.message == 'PSFR: schedule exact approved TikTok transition'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Prepare durable campaign receipts
+        run: |
+          git config user.name 'PSFR automation'
+          git config user.email 'psfr-automation@users.noreply.github.com'
+      - name: Schedule or refill only the fourteen approved TikTok posts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python transition_campaign.py
