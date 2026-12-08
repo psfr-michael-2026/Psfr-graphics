@@ -1,0 +1,30 @@
+{
+  "checked_at": "2026-12-08T13:49:00Z",
+  "channel": "6adac5fe778b240e2f96a871",
+  "authority": "Michael's explicit exact posts 1–14 approval and subsequent all old TikTok drafts deletion confirmation in this chat",
+  "old_drafts_deleted": 12,
+  "queue_before": 0,
+  "drafts_after_cleanup": 0,
+  "sent_before_and_after": 140,
+  "scheduled_count": 10,
+  "scheduled_posts": "01–10",
+  "verified_slots": "2026-12-08T19:00:00Z through 2026-12-13T07:00:00Z, every 12 hours",
+  "approved_draft_posts": "11–14",
+  "draft_slots": [
+    "2026-12-13T19:00:00Z",
+    "2026-12-14T07:00:00Z",
+    "2026-12-14T19:00:00Z",
+    "2026-12-15T07:00:00Z"
+  ],
+  "publishing_mode": "automatic",
+  "verification": "Refreshed signed-in Buffer channel Queue and Drafts, visible exact captions, video previews and London times",
+  "unchanged": "Facebook, Instagram and previously published videos",
+  "failures": [
+    "Initial workflow YAML error corrected before any Buffer call",
+    "API HTTP401 Unauthorized before any post mutation; switched to signed-in UI",
+    "Buffer Free limit ten scheduled posts; four exact approved drafts staged"
+  ],
+  "follow_up": "One-time saved ChatGPT task Finish PSFR transition queue, 10 December 2026 morning, to schedule same four drafts when capacity opens",
+  "api_hold": "Workflow manual-only; runner disabled to avoid duplicate UI posts; reconcile IDs before any API restart",
+  "post_now": "Existing exact approved video01 supplied separately for Michael's own upload; no immediate publication claimed"
+}
