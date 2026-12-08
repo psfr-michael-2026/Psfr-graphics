@@ -1,0 +1,40 @@
+{
+  "authority": "Michael corrected campaign narrative: overwhelming response asking TikTok account return to previous posting subjects; PSFR moves solely to Facebook. No Sage or Grimoire references.",
+  "correct_caption": "Following an overwhelming response asking for this TikTok account to return to its previous posting subjects, we have decided to move PSFR solely over to Facebook. We’re listening.\n\nPlease search for PSFR Health Systems on Facebook.",
+  "notification": {
+    "sent": "2026-12-08T14:06:00Z",
+    "status": "Notified",
+    "mode": "notification",
+    "caption_verified_full": true,
+    "media": "PSFR-Facebook-Corrected.mp4",
+    "library_file_id": "libfile_c02bca600e708191a8f09c2554788556",
+    "public_publication": false,
+    "requires_user_music_handover": true
+  },
+  "queue_paused_verified": true,
+  "old_refill_automation_paused": true,
+  "scheduled_total": 10,
+  "approved_drafts_total": 4,
+  "corrected_and_full_caption_verified": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "entry5": "Corrected video attached, but old caption text remains prepended; must replace whole textbox using select-all rather than append.",
+  "remaining_entries_needing_correction": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "hold_reason": "Automatic approval review rejected bulk replacement as beyond checking instruction. Need explicit user approval before remaining replacements and resuming queue. Do not bypass.",
+  "previous_campaign_approval_revoked": true,
+  "facebook_instagram_untouched": true
+}
