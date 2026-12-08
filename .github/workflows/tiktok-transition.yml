@@ -13,7 +13,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   campaign:
-    if: github.event_name != 'push' || github.event.head_commit.message == 'PSFR: schedule exact approved TikTok transition'
+    if: >-
+      github.event_name != 'push' || github.event.head_commit.message == 'PSFR: schedule exact approved TikTok transition'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
