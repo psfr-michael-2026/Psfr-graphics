@@ -15,6 +15,8 @@ def save(state):
   subprocess.run(['git','commit','-m','PSFR: record exact approved TikTok campaign receipt'],check=True)
   subprocess.run(['git','push','origin','HEAD:main'],check=True)
 def main():
+ print('Campaign now owned by existing Buffer UI posts. API disabled to prevent duplicates; reconcile UI IDs before any future API use.')
+ return
  now=datetime.now(timezone.utc)
  if not datetime(2026,12,8,tzinfo=timezone.utc)<=now<datetime(2026,12,16,tzinfo=timezone.utc):
   print('Outside finite campaign window; no calls.');return
